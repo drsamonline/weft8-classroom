@@ -2,6 +2,12 @@
 
 # Weft-8 Classroom
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="weft8-classroom — Weft-8 Classroom — a teacher's pack and exercises for teaching how a computer works, offline, in one file." width="100%">
+</p>
+<!-- visual:end -->
+
 <!-- shot:start -->
 
 ![Screenshot](docs/shot.png)
@@ -77,7 +83,6 @@ The suite asserts the three things a teaching pack must be able to promise:
 3. **the checks bite** — subtracting instead of adding, forgetting to `LOAD` back, ending a subroutine
    with `HLT` instead of `RET`, and writing one byte when two were asked for are all caught, each with the
    message a teacher would give
-
 
 ## The Weft-8 family
 
